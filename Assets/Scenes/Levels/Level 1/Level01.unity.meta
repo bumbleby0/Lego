@@ -1,14 +1,7 @@
 fileFormatVersion: 2
-guid: b6734f26297e543b1ad27a8b06de539a
+guid: e03d185da79bf7c4ba58510c6dac4eeb
 DefaultImporter:
   externalObjects: {}
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 179847
-  packageName: "\0\0\0\0\0\0\0\0\0\0/k\x01\0\0\0"
-  packageVersion: 3.0.0
-  assetPath: Assets/LEGO/Scenes/Playground.unity
-  uploadId: 489201

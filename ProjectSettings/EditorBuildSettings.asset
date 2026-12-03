@@ -8,6 +8,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Levels/Cutscene 1/Cutscene01.unity
     guid: b6734f26297e543b1ad27a8b06de539a
+  - enabled: 1
+    path: Assets/Scenes/Levels/Level 2/Level02.unity
+    guid: 6742646be8b5c564e877d1f197355a0a
   m_configObjects:
     com.unity.input.settings: {fileID: 11400000, guid: ca76dcc7e0aef4b308179401bd5ac214,
       type: 2}
